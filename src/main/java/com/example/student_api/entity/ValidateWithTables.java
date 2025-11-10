@@ -17,6 +17,7 @@ public class ValidateWithTables {
     @Column(name = "full_name", nullable = false)
     private String name;
 
+    @NotEmpty(message = "......")
     @NotBlank(message = "Gender is required")
     @Pattern(regexp = "Male|Female", message = "Gender must be Male or Female only")
     @Column(nullable = false)
